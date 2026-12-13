@@ -1,0 +1,124 @@
+[
+  {
+    "name": "OpenRouter",
+    "baseURL": "https://openrouter.ai/api/v1",
+    "apiKey": "",
+    "apiKeys": [
+      ""
+    ],
+    "models": [
+      {
+        "modelName": "openai/gpt-oss-120b",
+        "description": "GPT-OSS 120B - primary bot model",
+        "requestParams": {
+          "provider": {
+            "only": [
+              "cerebras",
+              "groq"
+            ],
+            "sort": "throughput"
+          }
+        }
+      },
+      {
+        "modelName": "google/gemma-4-31b-it",
+        "description": "Gemma 4 31B"
+      }
+    ],
+    "visionModels": [
+      {
+        "modelName": "google/gemma-4-31b-it",
+        "description": "Gemma 4 31B Vision"
+      }
+    ],
+    "supportsVision": true,
+    "defaultModel": "openai/gpt-oss-120b",
+    "defaultVisionModel": "google/gemma-4-31b-it",
+    "maxImages": 4,
+    "defaultPrimary": true,
+    "defaultVisionPrimary": true
+  },
+
+  {
+    "name": "Gemini",
+    "baseURL": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "apiKey": "",
+    "apiKeys": [
+      ""
+    ],
+    "models": [
+      {
+        "modelName": "gemini-3.5-flash-lite",
+        "description": "Gemini Flash Lite - secondary bot model"
+      },
+      {
+        "modelName": "gemini-3.6-flash",
+        "description": "Gemini Flash - accurate fallback"
+      }
+    ],
+    "visionModels": [
+      {
+        "modelName": "gemini-3.5-flash-lite",
+        "description": "Gemini Flash Lite Vision - secondary vision"
+      },
+      {
+        "modelName": "gemini-3.6-flash",
+        "description": "Gemini Flash Vision - accurate fallback"
+      }
+    ],
+    "supportsVision": true,
+    "defaultModel": "gemini-3.5-flash-lite",
+    "defaultVisionModel": "gemini-3.5-flash-lite",
+    "maxImages": 4,
+    "defaultSecondary": true,
+    "defaultVisionSecondary": true
+  },
+
+  {
+    "name": "Cerebras",
+    "baseURL": "https://api.cerebras.ai/v1",
+    "apiKey": "YOUR_CEREBRAS_API_KEY",
+    "apiKeys": [
+      "YOUR_CEREBRAS_API_KEY"
+    ],
+    "models": [
+      {
+        "modelName": "gpt-oss-120b",
+        "description": "GPT-OSS 120B"
+      },
+      {
+        "modelName": "gemma-4-31b",
+        "description": "Gemma 4 31B"
+      }
+    ],
+    "visionModels": [
+      {
+        "modelName": "gemma-4-31b",
+        "description": "Gemma 4 31B Vision"
+      }
+    ],
+    "supportsVision": true,
+    "defaultModel": "gpt-oss-120b",
+    "maxImages": 2
+  },
+
+  {
+    "name": "Groq",
+    "baseURL": "https://api.groq.com/openai/v1",
+    "apiKey": "",
+    "apiKeys": [
+      ""
+    ],
+    "models": [
+      {
+        "modelName": "openai/gpt-oss-120b",
+        "description": "GPT-OSS 120B"
+      },
+      {
+        "modelName": "openai/gpt-oss-20b",
+        "description": "GPT-OSS 20B"
+      }
+    ],
+    "supportsVision": false
+  }
+]
